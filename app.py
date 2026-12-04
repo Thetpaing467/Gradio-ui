@@ -108,6 +108,7 @@ def task_pip():
         "requests": "requests",
         "numpy": "numpy",
             "huggingface_hub": "huggingface_hub",
+            "demucs": "demucs",
     }
     missing = []
     for dist, spec in need.items():
